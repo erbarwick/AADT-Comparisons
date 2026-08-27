@@ -32,11 +32,14 @@ import re
 import calendar
 import pandas as pd
 from pathlib import Path
+from dotenv import load_dotenv
+
 
 # ---------------------------------------------------------------------------
 # CONFIGURATION
 # ---------------------------------------------------------------------------
-ROOT_DATA = '/Users/erb/VAULT_LOCAL/Research/CERCET/notes/AADT Comparisons/data'
+load_dotenv()
+ROOT_DATA = os.getenv("ROOT_DATA")
 CENSUS_ROOT = os.path.join(ROOT_DATA, 'CT_CENSUS_AADT')
 
 START_YEAR = 2013

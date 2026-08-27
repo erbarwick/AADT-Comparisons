@@ -15,15 +15,18 @@ Usage:
   2. Adjust ROOT_DATA, START_YEAR, END_YEAR if needed.
   3. Run: python download_pems_annual.py
 """
-
+from dotenv import load_dotenv
 # ------------------------------------------------------------------
 # CONFIGURATION
 # ------------------------------------------------------------------
-EMAIL = "erbarwick@ucdavis.edu"
-PASSWORD = "houseSi;7"
+# PeMS credentials
+load_dotenv()
+print("NOTE: This program will be accessing the PeMS site via http, which is unencrypted. Please make sure you do not use a password that you share with other sites.")
+EMAIL = os.getenv("PEMS_USERNAME")
+PASSWORD= os.getenv("PEMS_PASSWORD")
 
 # Root directory to start recursive walk (your project folder)
-ROOT_DATA = "/Users/erb/VAULT_LOCAL/Research/CERCET/notes/AADT Comparisons/data"
+ROOT_DATA = os.getenv("ROOT_DATA")
 
 START_YEAR = 2013
 END_YEAR = 2024
