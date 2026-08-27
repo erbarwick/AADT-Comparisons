@@ -1,0 +1,10 @@
+Starting Month	Fwy	CA PM	Abs PM	VDS	Name	Type	Arithmetic Mean	ASTM Std 1442	Conv. AASHTO	Prov. AASHTO	Sum of 24 Annual Avg Hours	Mod. ASTM Std	Mod. Conv. AASHTO	Mod. Prov. AASHTO	% Data Used	K
+01/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	14033				14034				1	0
+02/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	14033				14034				1	0
+03/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	14033				14034				1	0
+04/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	18711				18711				1	0
+05/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	18711				18711				1	0
+06/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	18711				18711				1	0
+07/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	18711				18711				1	0
+08/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	18711				18711				1	0
+12/01/2013 00:00:00	US101-N	1.89	404.08	400981	S of Willow Rd inside o	ML	90830				90282				4	6585

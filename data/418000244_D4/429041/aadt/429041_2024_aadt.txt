@@ -1,0 +1,1 @@
+Starting Month	Fwy	CA PM	Abs PM	VDS	Name	Type	Arithmetic Mean	ASTM Std 1442	Conv. AASHTO	Prov. AASHTO	Sum of 24 Annual Avg Hours	Mod. ASTM Std	Mod. Conv. AASHTO	Mod. Prov. AASHTO	% Data Used	K

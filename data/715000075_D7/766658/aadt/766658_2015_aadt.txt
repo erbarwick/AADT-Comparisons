@@ -1,0 +1,115 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<html>
+  <head>
+    <title>PeMS Internal Error</title>
+    <link rel="stylesheet" type="text/css" href="/Shared/styles/bts.css?version=20.0.1">
+  </head>
+
+  <body>
+
+  
+<div id="top-banner">
+
+	
+  <div id="banner-left">
+    <a href="/" title="20.0.1">
+    <div id="client-logo">
+  <a href="/" title="20.0.1">
+    <img src="/Images/caltrans-log-top.jpg" alt="Caltrans" border="0"/>
+  </a>
+  <div id="pems-title"><a href="/">PeMS</a></div>
+    <div id="pems-version"><a href="/">20.0.1</a>
+  </div>
+</div>
+        </a>
+  </div>
+    
+
+  <div id="banner-right">
+    <div id="banner-right-logout">
+        <i class="fa fa-angle-double-right fa-fw" style="color:white"></i>
+        <a href="/?logout=1">Logout</a>
+   </div>
+    <div id="banner-right-help">
+        <i class="fa fa-question fa-fw" style="color:white"></i>
+        <a href="/?dnode=Help">Help</a>
+    </div>
+    <div id="banner-right-account">      <i class="fa fa-home fa-fw" style="color:white"></i>
+      <a href="/?report_form=1&amp;s_time_id=1420070400&amp;e_time_id=1451606399&amp;view=rt&amp;dnode=search&amp;content=cnt_search">Home</a>    </div>            
+    <div id="banner-right-username">
+      Welcome, Emmet<i class="fa fa-chevron-down fa-fw" style="color:white"></i>     
+    </div>
+    
+    <div class="clear">&nbsp;</div>
+    <div id="search-box">
+            <form id="srch_box_sm" name="srch_box_sm" method="get" action="/"
+      onsubmit="return (document.srch_box_sm.qy.value.length > 0)">
+  <input type="hidden" name="dnode" value="search"/>
+  <input type="hidden" name="content" value="solr_search"/>
+    <input type="hidden" name="view" 
+    value="m"/>
+    <input type="text" id="search-qy" name="qy" size="20" maxlength="80"
+    value="" />
+  <input id="search-submit" type="submit" value="Search"/>
+  <div id="search-qy-autocomp"></div>
+</form>
+
+<script type="text/javascript">
+initSearchAutoComplete("search-qy", "search-qy-autocomp");
+</script>          </div>
+    <div id="username_submenu">
+        <a href="/?dnode=Account&content=preferences">Manage Account</a>
+    </div>
+  </div>
+  <div class="clear">&nbsp;</div>
+</div>
+  <div style="margin-left: 10px;">
+
+  <h1>Application Halted</h1>
+
+  
+  The PeMS application has been halted due the following error.
+  <div style="font-style: italic; margin-top: 10px; margin-bottom: 10px;">
+              Missing numeric segment identifier.
+  </div>
+
+  
+  Please contact technical support for further assistance.
+
+  </div>
+
+  <div style="border-top: solid 1px gray; margin-top: 5px; margin-left: 5px;">
+    <div id="footer-copyright">Copyright &copy; 2026 State of California</div>
+<div id="footer-terms"><a href="/?report_form=1&amp;s_time_id=1420070400&amp;e_time_id=1451606399&amp;dnode=Help&amp;content=help_tou">Conditions of Use</a></div>
+<div id="footer-feedback"><a href="javascript:void(0)">Email Technical Support</a></div>
+<div id="footer-poweredby">Powered by <a href="http://www.iteris.com/" 
+    target="_blank">Iteris, Inc.</a>.</div>
+
+
+<script type="text/javascript">
+    jQuery(document).ready(function() {        
+        var currentTime = moment().tz("America/Los_Angeles");
+        var currentDay = currentTime.day();
+        var currentHour = currentTime.hour();
+        
+        if (currentDay === 0 && currentHour <= 19) {
+            $('#maintenance-message').show();
+        }
+    });
+</script>
+  </div>
+
+  <!-- Google Analytics Active: G-G8G28DJ4NS -->
+<script async src=https://www.googletagmanager.com/gtag/js?id=G-G8G28DJ4NS></script>
+<script type="text/javascript">
+  
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  
+  gtag('js', new Date());
+  gtag('config', 'G-G8G28DJ4NS');
+</script>
+
+  </body>
+</html>

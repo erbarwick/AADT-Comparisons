@@ -1,0 +1,7 @@
+Starting Month	Fwy	CA PM	Abs PM	VDS	Name	Type	Arithmetic Mean	ASTM Std 1442	Conv. AASHTO	Prov. AASHTO	Sum of 24 Annual Avg Hours	Mod. ASTM Std	Mod. Conv. AASHTO	Mod. Prov. AASHTO	% Data Used	K
+01/01/2017 00:00:00	US101-N	1.8	403.99	400981	Willow Rd rm-n-loop	ML	96549				94362				30	6763
+02/01/2017 00:00:00	US101-N	1.8	403.99	400981	Willow Rd rm-n-loop	ML	96952				95104				25	6732
+03/01/2017 00:00:00	US101-N	1.8	403.99	400981	Willow Rd rm-n-loop	ML	98224				96545				22	6717
+04/01/2017 00:00:00	US101-N	1.8	403.99	400981	Willow Rd rm-n-loop	ML	98012				96609				15	6715
+05/01/2017 00:00:00	US101-N	1.8	403.99	400981	Willow Rd rm-n-loop	ML	98493				97015				10	6614
+06/01/2017 00:00:00	US101-N	1.8	403.99	400981	Willow Rd rm-n-loop	ML	94614				94403				3	6247
